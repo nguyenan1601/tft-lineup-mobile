@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "TFT Lineup",
+    "slug": "tft-lineup-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/lineup.png",
+    "scheme": "tftlineupmobile",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#090F19",
+        "foregroundImage": "./assets/images/lineup-foreground.png",
+        "monochromeImage": "./assets/images/lineup-mono.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/lineup-favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/lineup-foreground.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#DCF3FF"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
