@@ -42,7 +42,7 @@ export default function BisScreen() {
         keyExtractor={(c) => c.apiName}
         contentContainerStyle={{ padding: 12, paddingBottom }}
         refreshControl={<RefreshControl refreshing={false} onRefresh={clearCache} tintColor={C.accent} />}
-        ListEmptyComponent={champs.error ? <Empty text={`Lỗi: ${champs.error.message}`} /> : undefined}
+        ListEmptyComponent={champs.error ? <Empty text="Không tải được danh sách tướng. Kéo xuống để thử lại." /> : undefined}
         renderItem={({ item }) => (
           <View style={s.row}>
             <Asset kind="champions/champion_icons" apiName={item.apiName} size={44} radius={22} />

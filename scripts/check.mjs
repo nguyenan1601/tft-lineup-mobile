@@ -1,4 +1,8 @@
 // Runnable check for the data layer: node scripts/check.mjs
+import titles from '../lib/vi/titles.json' with { type: 'json' };
+import tips from '../lib/vi/tips.json' with { type: 'json' };
+import itemsVi from '../lib/vi/items.json' with { type: 'json' };
+import augmentsVi from '../lib/vi/augments.json' with { type: 'json' };
 import { teamCode } from '../lib/teamCode.ts';
 
 const SITE = 'https://tftacademy.com';
@@ -14,6 +18,23 @@ const comps = guides.filter((c) => c.isPublic && c.set === 19);
 ok(comps.length > 0, `comps set19 public = ${comps.length}`);
 ok(comps.every((c) => c.tier && c.compSlug && c.finalComp.length), 'every comp has tier/slug/finalComp');
 ok(new Set(comps.map((c) => c.compSlug)).size === comps.length, 'compSlug unique (used as route param)');
+
+for (const comp of comps) {
+  if (!titles[comp.title]) throw new Error('Missing Vietnamese title: ' + comp.title);
+  for (const text of [...comp.tips.map(t => t.tip), comp.augmentsTip].filter(Boolean)) {
+    if (!tips[text.trim().replace(/\s+/g, ' ')]) throw new Error('Missing Vietnamese tip: ' + comp.compSlug);
+  }
+}
+ok(comps.every(c => c.tips.every(t => /^Stage \d+$/.test(t.stage))), 'Vietnamese stage labels and guide coverage');
+for (const [kind, translations] of [['items', itemsVi], ['augments', augmentsVi]]) {
+  const assets = (await json(SITE + '/api/assets/' + kind + '?set=19'))[kind];
+  const missing = assets.filter(a => {
+    const vi = translations[a.apiName];
+    return !vi?.name || !vi.description?.trim();
+  });
+  ok(!missing.length, kind + ' Vietnamese coverage ' + assets.length + ', missing: ' +
+    missing.map(a => a.apiName).join(', '));
+}
 
 const { items_tierlists } = await json(`${SITE}/api/tierlist/items`);
 const latest = new Map();

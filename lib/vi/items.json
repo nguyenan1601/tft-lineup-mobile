@@ -1,0 +1,650 @@
+{
+  "DA_IonicSpark19_SmallCritConsumable": {
+    "name": "Bùa May Mắn",
+    "description": "Dùng lên tướng Ionic Spark để tăng 10% tỉ lệ chí mạng."
+  },
+  "DA_IonicSpark19_LargeCritConsumable": {
+    "name": "Túi Mù Purritos Lớn",
+    "description": "Dùng lên tướng Ionic Spark để tăng 50% tỉ lệ chí mạng."
+  },
+  "DA_IonicSpark19_SmallAPConsumable": {
+    "name": "Bùa Cuồng Nhiệt",
+    "description": "Dùng lên tướng Ionic Spark để tăng 15% sức mạnh phép thuật."
+  },
+  "DA_IonicSpark19_LargeAPConsumable": {
+    "name": "Ô Mix Lớn",
+    "description": "Dùng lên tướng Ionic Spark để tăng 50% sức mạnh phép thuật."
+  },
+  "DA_IonicSpark19_SmallASConsumable": {
+    "name": "Bùa Sung Mãn",
+    "description": "Dùng lên tướng Ionic Spark để tăng 12% tốc độ đánh."
+  },
+  "DA_IonicSpark19_LargeASConsumable": {
+    "name": "Chip Cá Mập Lớn",
+    "description": "Dùng lên tướng Ionic Spark để tăng 50% tốc độ đánh."
+  },
+  "DA_IonicSpark19_SmallHPConsumable": {
+    "name": "Bùa Hân Hoan",
+    "description": "Dùng lên tướng Ionic Spark để tăng 15% máu tối đa."
+  },
+  "DA_IonicSpark19_LargeHPConsumable": {
+    "name": "Cần Tây XÉ SỢI Lớn",
+    "description": "Dùng lên tướng Ionic Spark để tăng 50% máu tối đa."
+  },
+  "DA_KDA19_Emblem": {
+    "name": "Ấn K/DA",
+    "description": "Chủ sở hữu nhận thêm tộc hệ K/DA."
+  },
+  "DA_Heartsteel19_Emblem": {
+    "name": "Ấn Heartsteel",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Heartsteel. Khi được chọn làm thần tượng, nhận 125% mọi hiệu ứng cộng thêm của Heartsteel."
+  },
+  "DA_Arcanist19_Emblem": {
+    "name": "Ấn Pháp Sư",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Pháp Sư. Hồi 10 năng lượng khi hạ gục kẻ địch."
+  },
+  "DA_Bodyguard19_Emblem": {
+    "name": "Ấn Vệ Sĩ",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Vệ Sĩ. Nhận sức mạnh công kích bằng 20% tổng giáp và sức mạnh phép thuật bằng 20% tổng kháng phép."
+  },
+  "DA_IllBeats19_Emblem": {
+    "name": "Ấn IllBeats",
+    "description": "Chủ sở hữu nhận thêm tộc hệ IllBeats."
+  },
+  "DA_IonicSpark19_Emblem": {
+    "name": "Ấn Ionic Spark",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Ionic Spark."
+  },
+  "DA_DemonVision19_Emblem": {
+    "name": "Ấn Rock",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Rock."
+  },
+  "DA_Oceansong19_Emblem": {
+    "name": "Ấn Beach Pop",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Beach Pop."
+  },
+  "DA_Pentakill19_Emblem": {
+    "name": "Ấn Pentakill",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Pentakill."
+  },
+  "DA_Jazz19_Emblem": {
+    "name": "Ấn Jazz",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Jazz."
+  },
+  "DA_TrueDamage19_Emblem": {
+    "name": "Ấn True Damage",
+    "description": "Chủ sở hữu nhận thêm tộc hệ True Damage."
+  },
+  "DA_Swiftstriker19_Emblem": {
+    "name": "Ấn Tốc Kích",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Tốc Kích. Đòn đánh gây thêm sát thương chuẩn."
+  },
+  "DA_Renegade19_Emblem": {
+    "name": "Ấn Ngoại Đạo",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Ngoại Đạo. Đòn chí mạng có 50% cơ hội gây thêm 40% sát thương chí mạng."
+  },
+  "DA_Virtuosos19_Emblem": {
+    "name": "Ấn Cổ Điển",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Cổ Điển. Kẻ địch trúng kỹ năng bị mê hoặc trong 3 giây."
+  },
+  "DA_Choreographer19_Emblem": {
+    "name": "Ấn Biên Đạo",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Biên Đạo. Ở hai hàng trước, tăng 25% hồi máu và lá chắn. Ở hai hàng sau, tăng 20% tốc độ đánh và thêm tốc độ di chuyển."
+  },
+  "DA_Juggernaut19_Emblem": {
+    "name": "Ấn Dũng Sĩ",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Dũng Sĩ. Miễn nhiễm khống chế. Nhận 5% khuếch đại sát thương với mỗi 1.000 máu tối đa."
+  },
+  "DA_Manager19_Emblem": {
+    "name": "Ấn Quản Lý",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Quản Lý. Khi dùng kỹ năng, hồi cho đồng minh trong ô tâm điểm 20% năng lượng đã tiêu hao."
+  },
+  "DA_Mosher19_Emblem": {
+    "name": "Ấn Đồ Tể",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Đồ Tể. Gây thêm tối đa 40% sát thương dựa trên máu đã mất của kẻ địch."
+  },
+  "DA_Hitmaker19_Emblem": {
+    "name": "Ấn Hitmaker",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Hitmaker. Trở thành một tay súng bổ sung."
+  },
+  "DA_Frontman19_Emblem": {
+    "name": "Ấn Hát Chính",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Hát Chính. Mỗi 5 giây, đòn đánh tiếp theo gây sát thương phép bằng 12% máu tối đa của chủ sở hữu."
+  },
+  "DA_Heavenscale19_HeavenlyPrayer": {
+    "name": "Cuộn Thỉnh Nguyện Thiên Giới",
+    "description": "Mỗi vòng tự trang bị một món ngẫu nhiên trong danh sách đề xuất."
+  },
+  "DA_Heavenscale19_DangerousItem": {
+    "name": "Cuộn Quái Thú",
+    "description": "Nhận kinh nghiệm dựa trên máu Linh Thú. Thắng người chơi để nhận thêm kinh nghiệm, tăng mạnh ở cấp 10. Thua liên tiếp có thể khiến Quái Thú nuốt chửng bạn. Đạt cấp 11 để nhận sức mạnh thiên giới."
+  },
+  "DA_Bard19_UniqueItem": {
+    "name": "Tù Và Lữ Khách Của Bard",
+    "description": "Kỹ năng của Bard tốn thêm 130 năng lượng và triệu hồi các tinh linh có thể bán để lấy kinh nghiệm."
+  },
+  "DA_GlitterBomb19_Emblem": {
+    "name": "Ấn Hyperpop",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Hyperpop."
+  },
+  "DA_Heartsteel19_PrismaticQuestItem": {
+    "name": "Nhiệm Vụ Kim Cương Heartsteel",
+    "description": "Giúp các thành viên Heartsteel chuẩn bị cho lần trở lại tiếp theo."
+  },
+  "DA_Pentakill19_PrismaticQuestItem": {
+    "name": "Nhiệm Vụ Kim Cương Pentakill",
+    "description": "Hạ 5 tướng để lập cú Pentakill!"
+  },
+  "DA_IonicSpark19_PrismaticQuestItem": {
+    "name": "Nhiệm Vụ Kim Cương Ionic Spark",
+    "description": "Trở thành người hâm mộ số một của Ionic Spark!"
+  },
+  "DA_TrueDamage19_PrismaticQuestItem": {
+    "name": "Nhiệm Vụ Kim Cương True Damage",
+    "description": "Phối lại một bản nhạc True Damage!"
+  },
+  "DA_KDA19_PrismaticQuestItem": {
+    "name": "Nhiệm Vụ Kim Cương KDA",
+    "description": "Đạt tổng cộng 21 sao K/DA."
+  },
+  "DA_ZekesHerald": {
+    "name": "Tụ Bão Zeke",
+    "description": "Chủ sở hữu và đồng minh cùng hàng trong phạm vi 2 ô nhận 33% tốc độ đánh."
+  },
+  "DA_RanduinsOmen": {
+    "name": "Khiên Băng Randuin",
+    "description": "Chủ sở hữu và đồng minh trong phạm vi 1 ô nhận 33 giáp và kháng phép."
+  },
+  "DA_ChaliceOfPower": {
+    "name": "Cốc Sức Mạnh",
+    "description": "Chủ sở hữu và đồng minh cùng hàng trong phạm vi 2 ô nhận 25% sức mạnh phép thuật và 1 hồi năng lượng."
+  },
+  "DA_ZZRotPortal": {
+    "name": "Thông Đạo Zz'rot",
+    "description": "Triệu hồi Bọ Hư Không lớn, mạnh dần theo từng giai đoạn."
+  },
+  "TFT_Emblem_CHANGEME": {
+    "name": "Ấn Phi Thường",
+    "description": "Chủ sở hữu nhận thêm tộc hệ Phi Thường. Khi tung chiêu, nhận 1% máu tối đa với mỗi 15 năng lượng tiêu hao."
+  },
+  "DA_IonicSpark19_SmallADConsumable": {
+    "name": "Bùa Bất Khuất",
+    "description": "Dùng lên tướng Ionic Spark để tăng 15% sức mạnh công kích."
+  },
+  "DA_Component_BFSword": {
+    "name": "Kiếm B.F.",
+    "description": "+10% sức mạnh công kích."
+  },
+  "DA_Component_NeedlesslyLargeRod": {
+    "name": "Gậy Quá Khổ",
+    "description": "+10% sức mạnh phép thuật."
+  },
+  "DA_RabadonsDeathcap": {
+    "name": "Mũ Phù Thủy Rabadon",
+    "description": "Nhận thêm 15% sức mạnh phép thuật từ mọi nguồn."
+  },
+  "DA_Component_NegatronCloak": {
+    "name": "Áo Choàng Bạc",
+    "description": "+20 kháng phép."
+  },
+  "DA_Component_GiantsBelt": {
+    "name": "Đai Khổng Lồ",
+    "description": "+150 máu."
+  },
+  "DA_Component_TearOfTheGoddess": {
+    "name": "Nước Mắt Nữ Thần",
+    "description": "+1 hồi năng lượng."
+  },
+  "DA_Component_RecurveBow": {
+    "name": "Cung Gỗ",
+    "description": "+10% tốc độ đánh."
+  },
+  "DA_Component_SparringGloves": {
+    "name": "Găng Đấu Tập",
+    "description": "+20% tỉ lệ chí mạng."
+  },
+  "DA_Component_ChainVest": {
+    "name": "Giáp Lưới",
+    "description": "+20 giáp."
+  },
+  "DA_Component_Spatula": {
+    "name": "Xẻng Vàng",
+    "description": "Dùng để ghép Ấn hoặc trang bị chiến thuật."
+  },
+  "DA_Component_FryingPan": {
+    "name": "Chảo Vàng",
+    "description": "Dùng để ghép Ấn hoặc trang bị chiến thuật."
+  },
+  "DA_ArchangelsStaff": {
+    "name": "Quyền Trượng Thiên Thần",
+    "description": "Mỗi 5 giây giao tranh nhận thêm 20% sức mạnh phép thuật."
+  },
+  "DA_ArchangelsStaffRadiant": {
+    "name": "Quyền Trượng Thiên Thần Ánh Sáng",
+    "description": "Mỗi 5 giây giao tranh nhận thêm 40% sức mạnh phép thuật."
+  },
+  "DA_WarmogsArmor": {
+    "name": "Giáp Máu Warmog",
+    "description": "Tăng 18% máu tối đa."
+  },
+  "DA_DragonsClawRadiant": {
+    "name": "Vuốt Rồng Ánh Sáng",
+    "description": "Tăng 28% máu tối đa. Mỗi 2 giây hồi 5% máu tối đa."
+  },
+  "DA_TacticiansCrown": {
+    "name": "Vương Miện Chiến Thuật",
+    "description": "Đội được thêm 1 ô tướng. Có 10% cơ hội nhận 1 vàng khi thắng giao tranh."
+  },
+  "DA_TitansResolve": {
+    "name": "Quyền Năng Khổng Lồ",
+    "description": "Khi tấn công hoặc chịu sát thương, nhận 2% sức mạnh công kích và sức mạnh phép thuật, cộng dồn tối đa 25 lần. Đủ cộng dồn sẽ nhận 15% máu tối đa và miễn nhiễm khống chế."
+  },
+  "DA_Bloodthirster": {
+    "name": "Huyết Kiếm",
+    "description": "Một lần mỗi giao tranh, khi còn 50% máu, nhận lá chắn bằng 25% máu tối đa và 15% hút máu toàn phần đến hết giao tranh."
+  },
+  "DA_Artifact_DeathsDefiance": {
+    "name": "Vũ Khúc Tử Thần",
+    "description": "Chuyển 50% sát thương nhận vào thành sát thương theo thời gian trong 4 giây. Phần này không thể kết liễu chủ sở hữu."
+  },
+  "DA_SpearOfShojin": {
+    "name": "Ngọn Giáo Shojin",
+    "description": "Đòn đánh cho thêm 5 năng lượng."
+  },
+  "DA_SteraksGage": {
+    "name": "Móng Vuốt Sterak",
+    "description": "Khi còn 60% máu, nhận lá chắn bằng 40% máu tối đa, giảm dần trong 4 giây."
+  },
+  "DA_Morellonomicon": {
+    "name": "Quỷ Thư Morello",
+    "description": "Đòn đánh và kỹ năng gây 1% Thiêu Đốt và 33% Vết Thương Sâu trong 10 giây."
+  },
+  "DA_MorellonomiconRadiant": {
+    "name": "Quỷ Thư Morello Ánh Sáng",
+    "description": "Đòn đánh và kỹ năng gây 2% Thiêu Đốt và 33% Vết Thương Sâu trong 10 giây."
+  },
+  "DA_SteadfastHeart": {
+    "name": "Trái Tim Kiên Định",
+    "description": "Nhận 5% chống chịu, tăng lên 15% khi còn trên 50% máu."
+  },
+  "DA_SteadfastHeartRadiant": {
+    "name": "Trái Tim Kiên Định Ánh Sáng",
+    "description": "Nhận 10% chống chịu, tăng lên 30% khi còn trên 50% máu."
+  },
+  "DA_SpiritVisage": {
+    "name": "Giáp Tâm Linh",
+    "description": "Hồi 2% máu đã mất mỗi giây."
+  },
+  "DA_SpiritVisage_Radiant": {
+    "name": "Giáp Tâm Linh Ánh Sáng",
+    "description": "Hồi 4% máu đã mất mỗi giây."
+  },
+  "DA_LastWhisper": {
+    "name": "Cung Xanh",
+    "description": "Đòn đánh và kỹ năng giảm 30% giáp mục tiêu trong 3 giây. Không cộng dồn."
+  },
+  "DA_LastWhisperRadiant": {
+    "name": "Cung Xanh Ánh Sáng",
+    "description": "Đòn đánh và kỹ năng giảm 30% giáp mục tiêu đến hết giao tranh. Không cộng dồn."
+  },
+  "DA_Artifact_Mittens": {
+    "name": "Găng Đấu Sĩ",
+    "description": "Thu nhỏ chủ sở hữu, tăng tốc độ di chuyển và miễn nhiễm Làm Chậm, Thiêu Đốt, Vết Thương Sâu."
+  },
+  "DA_GuinsoosRageblade": {
+    "name": "Cuồng Đao Guinsoo",
+    "description": "Nhận 7% tốc độ đánh cộng dồn mỗi giây."
+  },
+  "DA_GuinsoosRagebladeRadiant": {
+    "name": "Cuồng Đao Guinsoo Ánh Sáng",
+    "description": "Nhận 16% tốc độ đánh cộng dồn mỗi giây."
+  },
+  "DA_Artifact_RapidFireCannon": {
+    "name": "Đại Bác Liên Thanh",
+    "description": "Tăng 1 tầm đánh, mỗi lần hạ gục kẻ địch tăng thêm 1."
+  },
+  "DA_Crownguard": {
+    "name": "Vương Miện Hoàng Gia",
+    "description": "Đầu giao tranh nhận lá chắn bằng 20% máu tối đa trong 8 giây. Tăng 20% hiệu quả hồi máu và lá chắn nhận được."
+  },
+  "DA_CrownguardRadiant": {
+    "name": "Vương Miện Hoàng Gia Kim Cương",
+    "description": "Đầu giao tranh nhận lá chắn bằng 30% máu tối đa trong 8 giây. Tăng 50% hiệu quả hồi máu và lá chắn nhận được."
+  },
+  "DA_HandOfJustice": {
+    "name": "Bàn Tay Công Lý",
+    "description": "Nhận 18% sức mạnh công kích và phép thuật cùng 12% hút máu toàn phần. Trên 50% máu, tăng gấp đôi hai chỉ số sức mạnh. Dưới 50% máu, tăng gấp đôi hút máu."
+  },
+  "DA_HandOfJusticeRadiant": {
+    "name": "Bàn Tay Công Lý Ánh Sáng",
+    "description": "Nhận 35% sức mạnh công kích và phép thuật cùng 25% hút máu toàn phần. Trên 50% máu, tăng gấp đôi hai chỉ số sức mạnh. Dưới 50% máu, tăng gấp đôi hút máu."
+  },
+  "DA_HextechGunblade": {
+    "name": "Kiếm Súng Hextech",
+    "description": "Hồi cho đồng minh có tỉ lệ máu thấp nhất lượng máu bằng 20% sát thương gây ra."
+  },
+  "DA_HextechGunbladeRadiant": {
+    "name": "Kiếm Súng Hextech Ánh Sáng",
+    "description": "Hồi cho đồng minh có tỉ lệ máu thấp nhất lượng máu bằng 40% sát thương gây ra."
+  },
+  "DA_InfinityEdge": {
+    "name": "Vô Cực Kiếm",
+    "description": "Nhận hiệu ứng Chuẩn Xác."
+  },
+  "DA_InfinityEdgeRadiant": {
+    "name": "Vô Cực Kiếm Ánh Sáng",
+    "description": "Nhận hiệu ứng Chuẩn Xác."
+  },
+  "DA_Artifact_InfinityForce": {
+    "name": "Tam Luyện Kiếm",
+    "description": "Tăng nhiều chỉ số cho chủ sở hữu."
+  },
+  "DA_JeweledGauntlet": {
+    "name": "Găng Bảo Thạch",
+    "description": "Nhận hiệu ứng Chuẩn Xác."
+  },
+  "DA_JeweledGauntletRadiant": {
+    "name": "Găng Bảo Thạch Ánh Sáng",
+    "description": "Nhận hiệu ứng Chuẩn Xác."
+  },
+  "DA_Artifact_MogulsMail": {
+    "name": "Giáp Đại Hãn",
+    "description": "Khi chịu sát thương, nhận 1 giáp, 1 kháng phép và 3 máu, cộng dồn tối đa 35 lần. Khi đủ cộng dồn, nhận 1 vàng ngay và thêm 1 vàng mỗi 11 giây."
+  },
+  "DA_BloodthirsterRadiant": {
+    "name": "Huyết Kiếm Ánh Sáng",
+    "description": "Một lần mỗi giao tranh, khi còn 50% máu, nhận lá chắn bằng 50% máu tối đa và 30% hút máu toàn phần đến hết giao tranh."
+  },
+  "DA_Deathblade": {
+    "name": "Kiếm Tử Thần",
+    "description": "Nhận thêm 15% sức mạnh công kích từ mọi nguồn."
+  },
+  "DA_DeathbladeRadiant": {
+    "name": "Kiếm Tử Thần Ánh Sáng",
+    "description": "Nhận thêm 30% sức mạnh công kích từ mọi nguồn."
+  },
+  "DA_DragonsClaw": {
+    "name": "Vuốt Rồng",
+    "description": "Tăng 6% máu tối đa. Mỗi 2 giây hồi 2,5% máu tối đa."
+  },
+  "DA_VoidStaff": {
+    "name": "Trượng Hư Vô",
+    "description": "Đòn đánh và kỹ năng giảm 30% kháng phép mục tiêu trong 5 giây. Không cộng dồn."
+  },
+  "DA_VoidStaffRadiant": {
+    "name": "Trượng Hư Vô Ánh Sáng",
+    "description": "Đòn đánh và kỹ năng giảm 30% kháng phép mục tiêu đến hết giao tranh. Không cộng dồn."
+  },
+  "DA_BlueBuff": {
+    "name": "Bùa Xanh",
+    "description": "Đầu giao tranh nhận 10 năng lượng."
+  },
+  "DA_BlueBuffRadiant": {
+    "name": "Bùa Xanh Ánh Sáng",
+    "description": "Đầu giao tranh nhận 20 năng lượng."
+  },
+  "DA_ProtectorsVow": {
+    "name": "Lời Thề Hộ Vệ",
+    "description": "Đầu giao tranh nhận 20 năng lượng. Khi còn 40% máu, nhận 15 năng lượng và lá chắn bằng 20% máu tối đa."
+  },
+  "DA_ProtectorsVowRadiant": {
+    "name": "Lời Thề Hộ Vệ Ánh Sáng",
+    "description": "Đầu giao tranh nhận 40 năng lượng. Khi còn 40% máu, nhận 30 năng lượng và lá chắn bằng 50% máu tối đa."
+  },
+  "DA_TacticiansShield": {
+    "name": "Lá Chắn Chiến Thuật",
+    "description": "Đội được thêm 1 ô tướng. Có 10% cơ hội nhận 1 vàng khi chủ sở hữu bị hạ."
+  },
+  "DA_TacticiansCape": {
+    "name": "Áo Choàng Chiến Thuật",
+    "description": "Đội được thêm 1 ô tướng. Có 10% cơ hội nhận 1 vàng sau 10 giây giao tranh."
+  },
+  "DA_BrambleVest": {
+    "name": "Áo Choàng Gai",
+    "description": "Tăng 6% máu tối đa và giảm 5% sát thương từ đòn đánh. Khi trúng đòn đánh, gây 100 sát thương phép lên kẻ địch liền kề."
+  },
+  "DA_BrambleVestRadiant": {
+    "name": "Áo Choàng Gai Ánh Sáng",
+    "description": "Tăng 12% máu tối đa và giảm 10% sát thương từ đòn đánh. Khi trúng đòn đánh, gây 200 sát thương phép lên kẻ địch liền kề."
+  },
+  "DA_KrakensFury": {
+    "name": "Thịnh Nộ Thủy Quái",
+    "description": "Mỗi đòn đánh tăng 3,5% sức mạnh công kích, cộng dồn 15 lần. Sau 15 đòn đánh nhận 15% tốc độ đánh."
+  },
+  "DA_KrakensFury_Radiant": {
+    "name": "Thịnh Nộ Thủy Quái Ánh Sáng",
+    "description": "Mỗi đòn đánh tăng 7% sức mạnh công kích, cộng dồn 15 lần. Sau 15 đòn đánh nhận 30% tốc độ đánh."
+  },
+  "DA_SunfireCape": {
+    "name": "Áo Choàng Lửa",
+    "description": "Tăng 8% máu tối đa. Mỗi 2 giây gây 1% Thiêu Đốt và 33% Vết Thương Sâu trong 10 giây lên một địch trong 2 ô."
+  },
+  "DA_SunfireCape_Radiant": {
+    "name": "Áo Choàng Lửa Ánh Sáng",
+    "description": "Tăng 16% máu tối đa. Mỗi 2 giây gây 2% Thiêu Đốt và 33% Vết Thương Sâu trong 10 giây lên một địch trong 2 ô."
+  },
+  "DA_Artifact_GoldCollector": {
+    "name": "Đại Bác Hải Tặc",
+    "description": "Đòn đánh và kỹ năng kết liễu kẻ địch dưới 12% máu. Kết liễu tướng có 25% cơ hội nhận 1 vàng."
+  },
+  "DA_Quicksilver": {
+    "name": "Áo Choàng Thủy Ngân",
+    "description": "Miễn nhiễm khống chế trong 18 giây đầu giao tranh. Nhận 3% tốc độ đánh cộng dồn mỗi giây."
+  },
+  "DA_QuicksilverRadiant": {
+    "name": "Áo Choàng Thủy Ngân Ánh Sáng",
+    "description": "Miễn nhiễm khống chế trong 45 giây đầu giao tranh. Nhận 6% tốc độ đánh cộng dồn mỗi giây."
+  },
+  "DA_IonicSpark": {
+    "name": "Nỏ Sét",
+    "description": "Giảm 30% kháng phép của kẻ địch trong 2 ô. Khi chúng dùng kỹ năng, gây sát thương phép bằng 150% năng lượng đã tiêu hao."
+  },
+  "DA_IonicSparkRadiant": {
+    "name": "Nỏ Sét Ánh Sáng",
+    "description": "Giảm 30% kháng phép của kẻ địch trong 2 ô. Khi chúng dùng kỹ năng, gây sát thương phép bằng 300% năng lượng đã tiêu hao."
+  },
+  "DA_Evenshroud": {
+    "name": "Giáp Vai Nguyệt Thần",
+    "description": "Giảm 30% giáp của kẻ địch trong 2 ô. Nhận 15 giáp và kháng phép trong 15 giây đầu giao tranh."
+  },
+  "DA_EvenshroudRadiant": {
+    "name": "Giáp Vai Nguyệt Thần Ánh Sáng",
+    "description": "Giảm 30% giáp của kẻ địch trong 3 ô. Nhận 50 giáp và kháng phép trong 20 giây đầu giao tranh."
+  },
+  "DA_GargoyleStoneplate": {
+    "name": "Thú Tượng Thạch Giáp",
+    "description": "Nhận 10 giáp và kháng phép cho mỗi kẻ địch đang nhắm vào chủ sở hữu."
+  },
+  "DA_GargoyleStoneplate_Radiant": {
+    "name": "Thú Tượng Thạch Giáp Ánh Sáng",
+    "description": "Nhận 20 giáp và kháng phép cho mỗi kẻ địch đang nhắm vào chủ sở hữu."
+  },
+  "DA_ThiefsGloves": {
+    "name": "Găng Đạo Tặc",
+    "description": "Mỗi vòng tự trang bị 2 món ngẫu nhiên."
+  },
+  "DA_ThiefsGlovesRadiant": {
+    "name": "Găng Đạo Tặc Ánh Sáng",
+    "description": "Mỗi vòng tự trang bị 2 trang bị Ánh Sáng ngẫu nhiên."
+  },
+  "DA_AdaptiveHelm": {
+    "name": "Mũ Thích Nghi",
+    "description": "Nhận thêm 15% năng lượng từ mọi nguồn. Tướng Đỡ Đòn và Đấu Sĩ nhận 30 giáp và kháng phép. Các vai trò khác nhận 10% sức mạnh công kích và phép thuật."
+  },
+  "DA_AdaptiveHelm_Radiant": {
+    "name": "Mũ Thích Nghi Ánh Sáng",
+    "description": "Nhận thêm 30% năng lượng từ mọi nguồn. Tướng Đỡ Đòn và Đấu Sĩ nhận 80 giáp và kháng phép. Các vai trò khác nhận 35% sức mạnh công kích và phép thuật."
+  },
+  "DA_EdgeOfNight": {
+    "name": "Áo Choàng Bóng Tối",
+    "description": "Khi còn 40% máu, tạm thời không thể bị chọn làm mục tiêu, xóa hiệu ứng bất lợi và hồi 15% máu đã mất."
+  },
+  "DA_EdgeOfNightRadiant": {
+    "name": "Áo Choàng Bóng Tối Ánh Sáng",
+    "description": "Khi còn 40% máu, tạm thời không thể bị chọn làm mục tiêu, xóa hiệu ứng bất lợi và hồi toàn bộ máu đã mất."
+  },
+  "DA_GiantSlayer": {
+    "name": "Diệt Khổng Lồ",
+    "description": "Khuếch đại thêm 15% sát thương lên tướng Đỡ Đòn."
+  },
+  "DA_GiantSlayer_Radiant": {
+    "name": "Diệt Khổng Lồ Ánh Sáng",
+    "description": "Khuếch đại thêm 30% sát thương lên tướng Đỡ Đòn."
+  },
+  "DA_Artifact_GamblersBlade": {
+    "name": "Kiếm Của Tay Bạc",
+    "description": "Mỗi vàng đang giữ tăng 1% tốc độ đánh, tối đa 30 vàng. Mỗi đòn đánh có 6% cơ hội nhận 1 vàng."
+  },
+  "DA_Artifact_HorizonFocus": {
+    "name": "Kính Nhắm Ma Pháp",
+    "description": "Làm choáng kẻ địch sẽ gọi sét đánh trúng chúng, gây sát thương phép bằng 30% máu tối đa của mục tiêu."
+  },
+  "DA_Artifact_LichBane": {
+    "name": "Kiếm Tai Ương",
+    "description": "Đòn đánh đầu tiên sau mỗi lần dùng kỹ năng gây thêm sát thương phép."
+  },
+  "DA_Artifact_TheIndomitable": {
+    "name": "Bất Khuất",
+    "description": "Giảm mạnh tốc độ di chuyển, tăng 15% máu tối đa, miễn nhiễm khống chế và kéo mục tiêu hiện tại vào tầm cận chiến."
+  },
+  "DA_Artifact_Dawncore": {
+    "name": "Lõi Bình Minh",
+    "description": "Giảm 10 năng lượng cần để tung chiêu. Các lần tung chiêu tiếp theo giảm thêm 5%, tối thiểu 15 năng lượng."
+  },
+  "DA_Artifact_NavoriFlickerblade": {
+    "name": "Đao Chớp",
+    "description": "Mỗi đòn đánh tăng 4% tốc độ đánh cộng dồn. Cứ 3 đòn đánh nhận thêm 2% sức mạnh công kích và phép thuật."
+  },
+  "DA_Artifact_LightshieldCrest": {
+    "name": "Huy Hiệu Thánh Khiên",
+    "description": "Mỗi 3 giây, tạo lá chắn trong 5 giây cho đồng minh có tỉ lệ máu thấp nhất, bằng 70% tổng giáp và kháng phép của chủ sở hữu. Khi bị hạ, tạo lá chắn cho toàn đội."
+  },
+  "DA_Artifact_LudensTempest": {
+    "name": "Bão Tố Luden",
+    "description": "Gây sát thương phép bằng 100% sát thương vượt mức cộng 130 lên 2 kẻ địch gần mục tiêu nhất."
+  },
+  "DA_Artifact_Fishbones": {
+    "name": "Pháo Xương Cá",
+    "description": "Đòn đánh nhắm vào kẻ địch ngẫu nhiên. Tăng 2 tầm đánh."
+  },
+  "DA_Artifact_SeekersArmguard": {
+    "name": "Giáp Tay Seeker",
+    "description": "Mỗi lần tham gia hạ gục tăng 20 giáp, kháng phép và sức mạnh phép thuật."
+  },
+  "DA_Artifact_StatikkShiv": {
+    "name": "Dao Điện Statikk",
+    "description": "Mỗi đòn đánh thứ ba gây thêm sát thương phép bằng 15 cộng 35% sức mạnh phép thuật lên 6 kẻ địch."
+  },
+  "DA_Artifact_WitsEnd": {
+    "name": "Đao Tím",
+    "description": "Đòn đánh gây thêm sát thương phép. Hồi máu bằng 25% tổng sát thương phép gây ra."
+  },
+  "DA_Artifact_ZhonyasParadox": {
+    "name": "Lưỡng Cực Zhonya",
+    "description": "Một lần mỗi giao tranh, khi còn 40% máu, trở nên bất tử, miễn nhiễm khống chế và không thể bị chọn làm mục tiêu trong 3 giây."
+  },
+  "DA_Artifact_SilvermereDawn": {
+    "name": "Chùy Bạch Ngân",
+    "description": "Miễn nhiễm làm choáng. Đòn đánh làm choáng mục tiêu. Tốc độ đánh bị khóa ở 50%."
+  },
+  "DA_Artifact_TitanicHydra": {
+    "name": "Rìu Đại Mãng Xà",
+    "description": "Đòn đánh gây thêm sát thương vật lý bằng 2% máu tối đa cộng 4% sức mạnh công kích lên mục tiêu và kẻ địch liền kề."
+  },
+  "DA_RabadonsDeathcap_Radiant": {
+    "name": "Mũ Phù Thủy Rabadon Ánh Sáng",
+    "description": "Nhận thêm 30% sức mạnh phép thuật từ mọi nguồn."
+  },
+  "DA_SpearOfShojinRadiant": {
+    "name": "Ngọn Giáo Shojin Ánh Sáng",
+    "description": "Đòn đánh cho thêm 10 năng lượng."
+  },
+  "DA_SteraksGageRadiant": {
+    "name": "Móng Vuốt Sterak Ánh Sáng",
+    "description": "Khi còn 60% máu, nhận lá chắn bằng 80% máu tối đa, giảm dần trong 6 giây."
+  },
+  "DA_TitansResolve_Radiant": {
+    "name": "Quyền Năng Khổng Lồ Ánh Sáng",
+    "description": "Khi tấn công hoặc chịu sát thương, nhận 4% sức mạnh công kích và sức mạnh phép thuật, cộng dồn tối đa 25 lần. Đủ cộng dồn sẽ nhận 30% máu tối đa và miễn nhiễm khống chế."
+  },
+  "DA_StrikersFlailRadiant": {
+    "name": "Chùy Đoản Côn Ánh Sáng",
+    "description": "Đòn chí mạng khuếch đại 10% sát thương trong 5 giây, cộng dồn tối đa 4 lần."
+  },
+  "DA_StrikersFlail": {
+    "name": "Chùy Đoản Côn",
+    "description": "Đòn chí mạng khuếch đại 5% sát thương trong 5 giây, cộng dồn tối đa 4 lần."
+  },
+  "DA_WarmogsArmorRadiant": {
+    "name": "Giáp Máu Warmog Ánh Sáng",
+    "description": "Tăng 36% máu tối đa."
+  },
+  "DA_Item_Artifact_TalismanOfAscension": {
+    "name": "Bùa Thăng Hoa",
+    "description": "Sau 22 giây nhận 100% máu tối đa, 12 hồi năng lượng và 120% khuếch đại sát thương đến hết giao tranh."
+  },
+  "DA_Consumable_GoldenItemRemover": {
+    "name": "Nam Châm Hoàng Kim",
+    "description": "Dùng để tháo mọi trang bị của một tướng, không giới hạn số lần. Nam Châm nhận sau đó chuyển thành Búa Rèn Ma Thuật."
+  },
+  "DA_Artifact_Hullcrusher": {
+    "name": "Thần Búa Tiến Công",
+    "description": "Đầu giao tranh, nếu không có đồng minh liền kề, nhận 500 máu, 15% sức mạnh công kích và 15% sức mạnh phép thuật."
+  },
+  "DA_Artifact_BlightingJewel": {
+    "name": "Đá Hắc Hóa",
+    "description": "Sát thương phép giảm 3 kháng phép của mục tiêu. Nếu mục tiêu có 0 kháng phép, nhận 2 năng lượng thay thế."
+  },
+  "DA_Artifact_CappaJuice": {
+    "name": "Nước Cappa",
+    "description": "Mỗi lần tham gia hạ gục nhận 1 mũ. Mỗi mũ tăng 1% sức mạnh công kích và phép thuật. Khi bị hạ, mất 20% số mũ."
+  },
+  "DA_Artifact_VoidGauntlet": {
+    "name": "Găng Hư Không",
+    "description": "Tích trữ 30% máu tối đa và thêm 2,5% mỗi giây. Khi bị hạ, gây sát thương phép bằng lượng đã tích, chia đều cho kẻ địch trong 4 ô."
+  },
+  "DA_Artifact_AegisOfDawn": {
+    "name": "Khiên Hừng Đông",
+    "description": "Mỗi 2,5 giây, hút 3 giáp từ kẻ địch trong 1 ô và hồi máu theo giáp. Khi có thêm Khiên Hoàng Hôn, kích hoạt mỗi 1,25 giây."
+  },
+  "DA_Artifact_AegisOfDusk": {
+    "name": "Khiên Hoàng Hôn",
+    "description": "Mỗi 2,5 giây, hút 3 kháng phép từ kẻ địch trong 1 ô và gây sát thương phép bằng 18% kháng phép của chủ sở hữu. Khi có thêm Khiên Hừng Đông, kích hoạt mỗi 1,25 giây."
+  },
+  "DA_Artifact_EternalPact": {
+    "name": "Khế Ước Vĩnh Hằng",
+    "description": "Mỗi giao tranh, liên kết với đồng minh có máu tối đa cao nhất. Nhận 10 năng lượng khi họ tung chiêu và tạo lá chắn cho họ bằng 200% sức mạnh phép thuật mỗi 6 giây. Khi họ bị hạ, nhận 10 hồi năng lượng và 40% sức mạnh phép thuật."
+  },
+  "DA_Artifact_HellfireHatchet": {
+    "name": "Rìu Hỏa Ngục",
+    "description": "Đòn đánh gây thêm sát thương vật lý bằng 3% máu tối đa của chủ sở hữu. Mỗi 1% máu đã mất tăng 1,5% tốc độ đánh."
+  },
+  "DA_NashorsTooth": {
+    "name": "Nanh Nashor",
+    "description": "Mỗi đòn đánh cho thêm 2 năng lượng, tăng thêm khi chí mạng."
+  },
+  "DA_RedBuff": {
+    "name": "Bùa Đỏ",
+    "description": "Đòn đánh và kỹ năng gây 1% Thiêu Đốt và 33% Vết Thương Sâu trong 5 giây."
+  },
+  "DA_RedBuffRadiant": {
+    "name": "Bùa Đỏ Ánh Sáng",
+    "description": "Đòn đánh và kỹ năng gây 2% Thiêu Đốt và 33% Vết Thương Sâu trong 5 giây."
+  },
+  "DA_NashorsToothRadiant": {
+    "name": "Nanh Nashor Ánh Sáng",
+    "description": "Mỗi đòn đánh cho thêm 4 năng lượng, tăng thêm khi chí mạng."
+  },
+  "DA_Artifact_ForbiddenIdol": {
+    "name": "Dị Vật Tai Ương",
+    "description": "Chuyển 40% giá trị lá chắn thành máu tối đa."
+  },
+  "DA_Artifact_Manazane": {
+    "name": "Thánh Kiếm Manazane",
+    "description": "Sau lần tung chiêu đầu tiên, nhận 110 năng lượng trong 5 giây."
+  },
+  "DA_RadiantLuckyItemChest": {
+    "name": "Rương Trang Bị Ánh Sáng May Mắn",
+    "description": "Dùng lên tướng để mở kho trang bị phù hợp với tướng đó."
+  }
+}

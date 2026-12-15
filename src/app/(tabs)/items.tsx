@@ -4,6 +4,7 @@ import { RefreshControl, ScrollView, StyleSheet } from 'react-native';
 import { C, Chip, Detail, Empty, Header, Screen, TierSection } from '@/components/ui';
 import { clearCache, itemTiers, items } from '@/lib/tft';
 import { useDockPadding } from '@/components/Liquid';
+import { localizeAsset } from '@/lib/vi';
 import { useQuery } from '@/lib/useQuery';
 
 const TIERS = ['S', 'A', 'B', 'C', 'D', 'X'];
@@ -44,11 +45,11 @@ export default function ItemsScreen() {
       <ScrollView
         contentContainerStyle={{ padding: 12, paddingBottom }}
         refreshControl={<RefreshControl refreshing={false} onRefresh={clearCache} tintColor={C.accent} />}>
-        {types.error ? <Empty text={`Lỗi: ${types.error.message}`} /> : null}
+        {types.error ? <Empty text="Không tải được bảng trang bị. Kéo xuống để thử lại." /> : null}
         {groups.map((tier) => (
           <TierSection key={tier} tier={tier} count={tierlist![tier].length}>
             {tierlist![tier].map((apiName) => (
-              <Detail key={apiName} asset={byName.get(apiName) ?? { apiName, name: apiName }} kind="items" />
+              <Detail key={apiName} asset={localizeAsset('items', apiName, byName.get(apiName))} kind="items" />
             ))}
           </TierSection>
         ))}

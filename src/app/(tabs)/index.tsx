@@ -8,10 +8,12 @@ import { Asset, C, Chip, Empty, Header, Screen, TIER_COLOR } from '@/components/
 import { teamCode } from '@/lib/teamCode';
 import { clearCache, comps, patch, roster, subscribeRealtime, type Comp } from '@/lib/tft';
 import { glass, useDockPadding } from '@/components/Liquid';
+import { LineupGear } from '@/components/LineupGear';
 import { useQuery } from '@/lib/useQuery';
 
 const tiers = ['S', 'A', 'B', 'C', 'D', 'X'];
-const normalize = (value: string) => value.trim().toLowerCase().replace(/['’]/g, '');
+const normalize = (value: string) => value.trim().toLowerCase()
+  .normalize('NFD').replace(/[\u0300-\u036f'’]/g, '').replace(/đ/g, 'd');
 
 export default function CompsScreen() {
   const paddingBottom = useDockPadding();
@@ -31,7 +33,7 @@ export default function CompsScreen() {
     const query = normalize(search);
     return (compList.data ?? []).filter(comp => {
       if (tier && comp.tier !== tier) return false;
-      return !query || normalize(comp.title).includes(query) ||
+      return !query || normalize(comp.title).includes(query) || normalize(comp.originalTitle).includes(query) ||
         comp.finalComp.some(u => normalize(units.data?.get(u.apiName)?.name ?? u.apiName).includes(query));
     }).sort((a, b) => tiers.indexOf(a.tier) - tiers.indexOf(b.tier));
   }, [compList.data, units.data, search, tier]);
@@ -89,8 +91,7 @@ function Lineup({ comp, units, width }: {
   width: number;
 }) {
   const code = units ? teamCode(comp, units) : null;
-  const names = [...new Set(comp.finalComp.map(u => u.apiName))].filter(n => units?.get(n)?.hexIndex);
-  const size = Math.min(37, Math.floor((width - 28 - (names.length - 1) * 4) / Math.max(8, names.length)));
+  const open = () => router.push({ pathname: '/comp/[slug]', params: { slug: comp.compSlug } });
   const difficulty = comp.difficulty && { EASY: 'Dễ', MEDIUM: 'Trung bình', HARD: 'Khó' }[comp.difficulty];
   return (
     <View style={[s.card, { width }]}>
@@ -99,7 +100,7 @@ function Lineup({ comp, units, width }: {
           accessibilityRole="button"
           accessibilityLabel={comp.title}
           style={({ pressed }) => [s.comp, pressed && s.pressed]}
-          onPress={() => router.push({ pathname: '/comp/[slug]', params: { slug: comp.compSlug } })}>
+          onPress={open}>
           <View>
             {comp.mainChampion ? (
               <Asset kind="champions/champion_icons" apiName={comp.mainChampion.apiName} size={46} radius={23} />
@@ -115,15 +116,7 @@ function Lineup({ comp, units, width }: {
         </Pressable>
         {code ? <CopyTeam key={code} title={comp.title} code={code} compact /> : null}
       </View>
-      {names.length ? (
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel={'Xem bố trí ' + comp.title}
-          onPress={() => router.push({ pathname: '/comp/[slug]', params: { slug: comp.compSlug } })}
-          style={s.roster}>
-          {names.map(name => <Asset key={name} kind="champions/champion_icons" apiName={name} size={size} radius={10} />)}
-        </Pressable>
-      ) : null}
+      <LineupGear comp={comp} units={units} width={width - 26} onOpen={open} />
     </View>
   );
 }
@@ -146,5 +139,4 @@ const s = StyleSheet.create({
   info: { flex: 1 },
   name: { color: C.text, fontSize: 16, fontWeight: '700', letterSpacing: -0.2 },
   meta: { color: C.dim, fontSize: 12, marginTop: 4 },
-  roster: { flexDirection: 'row', gap: 4, paddingTop: 14 },
 });

@@ -4,6 +4,7 @@ import { RefreshControl, ScrollView, StyleSheet, View } from 'react-native';
 import { C, Chip, Detail, Empty, Header, Screen, TierSection } from '@/components/ui';
 import { augments, augmentGroups, clearCache } from '@/lib/tft';
 import { useDockPadding } from '@/components/Liquid';
+import { localizeAsset } from '@/lib/vi';
 import { useQuery } from '@/lib/useQuery';
 
 const TIERS = ['S', 'A', 'B', 'C', 'D'];
@@ -38,13 +39,13 @@ export default function AugmentsScreen() {
       <ScrollView
         contentContainerStyle={{ padding: 12, paddingBottom }}
         refreshControl={<RefreshControl refreshing={false} onRefresh={clearCache} tintColor={C.accent} />}>
-        {!tiers.length ? <Empty text="Không có dữ liệu cho lựa chọn này" /> : null}
+        {groups.error ? <Empty text="Không tải được nâng cấp. Kéo xuống để thử lại." /> : !tiers.length ? <Empty text="Không có dữ liệu cho lựa chọn này" /> : null}
         {tiers.map((tier) => (
           <TierSection key={tier} tier={tier} count={tierlist![tier].length}>
             {tierlist![tier].map((apiName) => (
               <Detail
                 key={apiName}
-                asset={byName.get(apiName) ?? { apiName, name: apiName }}
+                asset={localizeAsset('augments', apiName, byName.get(apiName))}
                 kind="augments"
               />
             ))}

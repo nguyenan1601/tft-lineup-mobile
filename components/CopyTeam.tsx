@@ -52,7 +52,7 @@ export function CopyTeam({ code, title, compact = false }: {
         </View>
       ) : null}
       {!compact && code ? (
-        <Text style={s.hint}>Vào TFT → Team Planner → Dán mã. Mã chỉ lưu tướng, không gồm vị trí, sao hay trang bị.</Text>
+        <Text style={s.hint}>Vào ĐTCL → Lập đội hình → Dán mã. Mã chỉ lưu tướng, không gồm vị trí, sao hay trang bị.</Text>
       ) : null}
     </View>
   );

@@ -1,3 +1,5 @@
+import { localizeComp } from './vi';
+
 const SITE = 'https://tftacademy.com';
 const ASSETS = 'https://assets.tftacademy.com';
 const PB = 'https://api.tftacademy.com';
@@ -57,7 +59,7 @@ export const icon = (kind: 'champions/champion_icons' | 'items' | 'augments', ap
 
 export const comps = () =>
   get<{ guides: Comp[] }>(`${SITE}/api/tierlist/comps`).then((d) =>
-    d.guides.filter((c) => c.isPublic && c.set === 19),
+    d.guides.filter((c) => c.isPublic && c.set === 19).map(localizeComp),
   );
 
 export const itemTiers = () =>
